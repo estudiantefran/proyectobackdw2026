@@ -1,0 +1,5 @@
+fjnavarro5sena_db_user
+
+Ei62px4FSyVZ0AQX
+
+mongodb+srv://fjnavarro5sena_db_user:<db_password>@proyecto-clase.chlq0r4.mongodb.net/?appName=proyecto-clase
